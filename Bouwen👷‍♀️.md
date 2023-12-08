@@ -52,7 +52,16 @@ De code integreert de micro-interactie door een 'Maak Lijst Aan' knop toe te voe
 
 **Stap 3** De functie binnen de `event listener` schakelt de class _hidden_ van het formulier in en uit met behulp van de `classlist.toggle('hidden')`. Als het formulier de class _hidden_ heeft, wordt deze verwijderd. En als het formulier de class _hidden_ niet heeft, wordt deze toegevoegd. Hierdoor wordt het formulier dus zichtbaar of verborgen wanneer de knop wordt geklikt.
 
+`Resultaat states`
 
+`1.`
+<img width="900" alt="Schermafbeelding 2023-12-08 om 02 30 20" src="https://github.com/Naddybs/fix-the-flow-interactive-website/assets/144009698/29bd6474-769f-4fec-827d-14db11f49b57">
+
+`2.`
+<img width="900" alt="Schermafbeelding 2023-12-08 om 02 30 43" src="https://github.com/Naddybs/fix-the-flow-interactive-website/assets/144009698/b37f3188-b9b7-4f19-bfbb-225a8e82c87c">
+
+`3.`
+<img width="900" alt="Schermafbeelding 2023-12-08 om 02 31 41" src="https://github.com/Naddybs/fix-the-flow-interactive-website/assets/144009698/ee2b6ba7-a44f-4046-a2ca-44424f8e61fa">
 
 
 

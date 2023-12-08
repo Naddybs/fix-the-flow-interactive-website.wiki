@@ -15,6 +15,39 @@ Hoe gebruik je het?: **element.classList.add('newClass')** Dit voegt dus een cla
 Wat is het?: Het is een methode om een functie toe te voegen die wordt uitgevoerd wanneer een bepaalde gebeurtenis plaatsvindt. Zoals het klikken op een knop waarbij vervolgens functies worden uitgevoerd in reactie op die gebeurtenissen.
 Hoe gebruik je het?: **element.addEventListener('click', function() { /* code */ })** Dit voegt een klikgebeurtenis toe.
 
+### Toepassing in code
+De code integreert de micro-interactie door een 'Maak Lijst Aan' knop toe te voegen. Wanneer gebruikers op de knop klikken, wordt het formulier met een invoerveld voor de lijstnaam getoond of verborgen (toggle) als het al zichtbaar is.
+
+`Code snippet`
+
+```HTML
+ <!-- intro section -->
+    <section class="intro">
+        <div class="icon-container">
+            <img id="lijsten-icon" src="assets/lijsten-icon.png" alt="lijsten-icon">
+        </div>
+        <h1>Mijn lijsten</h1>
+        
+        <button type="button" class="showFormButton"><h2>Maak lijst aan +</h2></button>
+        <form class="listForm" id="listForm">
+            <input type="text" id="listName">
+        </form>
+    </section>
+    <!-- main section -->
+    <section></section>
+    <!-- footer section -->
+    <section></section>
+    <script>
+        const showFormButton = document.querySelector('.showFormButton');
+        const listForm = document.querySelector('.listForm');
+
+        showFormButton.addEventListener('click', function(){
+            listForm.classList.toggle('hidden');
+        });
+
+    </script> 
+```
+
 
 
 

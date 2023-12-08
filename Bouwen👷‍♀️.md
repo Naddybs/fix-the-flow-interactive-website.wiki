@@ -44,6 +44,14 @@ De code integreert de micro-interactie door een 'Maak Lijst Aan' knop toe te voe
 
     </script> 
 ```
+`Uitwerking code`
+
+**Stap 1** Ik gebruik de `document.querySelector` om de knop met de class _showFormButton_ en het formulier met de class _listForm_ te selecteren. Deze geselecteerde elementen worden dus toegewezen aan de variabelen `document.querySelector`  _showFormButton_.
+
+**Stap 2** Ik voeg een `event listener` toe aan de knop (showFormButton) voor het 'click' evenement. Dit houdt in dat de functie die ik opgeef zal worden uitgevoerd zodra er op de knop wordt geklikt.
+
+**Stap 3** De functie binnen de `event listener` schakelt de class _hidden_ van het formulier in en uit met behulp van de `classlist.toggle('hidden')`. Als het formulier de class _hidden_ heeft, wordt deze verwijderd. En als het formulier de class _hidden_ niet heeft, wordt deze toegevoegd. Hierdoor wordt het formulier dus zichtbaar of verborgen wanneer de knop wordt geklikt.
+
 
 
 

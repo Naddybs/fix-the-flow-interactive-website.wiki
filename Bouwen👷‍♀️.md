@@ -33,10 +33,7 @@ De code integreert de micro-interactie door een 'Maak Lijst Aan' knop toe te voe
             <input type="text" id="listName">
         </form>
     </section>
-    <!-- main section -->
-    <section></section>
-    <!-- footer section -->
-    <section></section>
+   
     <script>
         const showFormButton = document.querySelector('.showFormButton');
         const listForm = document.querySelector('.listForm');

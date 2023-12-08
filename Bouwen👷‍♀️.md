@@ -13,7 +13,7 @@ Hoe gebruik je het?: **element.classList.add('newClass')** Dit voegt dus een cla
 
 *  `AddEventListener:` 
 Wat is het?: Het is een methode om een functie toe te voegen die wordt uitgevoerd wanneer een bepaalde gebeurtenis plaatsvindt. Zoals het klikken op een knop waarbij vervolgens functies worden uitgevoerd in reactie op die gebeurtenissen.
-Hoe gebruik je het?: element.addEventListener('click', function() { /* code */ }) Dit voegt een klikgebeurtenis toe.
+Hoe gebruik je het?: **element.addEventListener('click', function() { /* code */ })** Dit voegt een klikgebeurtenis toe.
 
 
 

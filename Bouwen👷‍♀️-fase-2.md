@@ -41,3 +41,17 @@ Het is handig om onbedoelde spaties rondom teksten van gebruikersinvoer te verwi
 
 <img width="800" alt="Schermafbeelding 2023-12-15 om 01 33 16" src="https://github.com/Naddybs/fix-the-flow-interactive-website/assets/144009698/fea5a504-841e-4fe9-a735-8f0e0cd474f3">
 
+## Code uitwerking JavaScript
+
+### Stap 1: Selecteer HTML-elementen
+```JavaScript
+const showFormButton = document.querySelector('.showFormButton');
+const listForm = document.querySelector('.listForm');
+const listButton = document.querySelector('.list-button');
+const listContainer = document.getElementById('listContainer');
+
+* De `document.querySelector` wordt gebruikt om HTML elementen te selecteren op basis van CSS selectors. In mijn code worden dus elementen geselecteerd met de .classes 'showFormButton', 'listForm', 'list-button', en het element met het #id 'listContainer'.
+
+
+
+

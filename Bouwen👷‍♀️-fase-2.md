@@ -13,11 +13,11 @@
 Het is handig om onbedoelde spaties rondom teksten van gebruikersinvoer te verwijderen.
 
 `4. createElement`
-Het is een methode om nieuwe HTML elementen te maken, deze worden vervolgens opgeslagen in de aangegeven variabele. Het wordt gebruikt om nieuwe elementen te maken die later aan de pagina kunnen worden toegevoegd.
+* Het is een methode om nieuwe HTML elementen te maken, deze worden vervolgens opgeslagen in de aangegeven variabele. Het wordt gebruikt om nieuwe elementen te maken die later aan de pagina kunnen worden toegevoegd.
 
 
 `5. appendChild`
-Het is een methode om een child element toe te voegen aan een parent element. Het voegt een nieuw element toe aan een bestaand element in de DOM. Het wordt gebruikt om elementen aan de pagina toe te voegen.
+* Het is een methode om een child element toe te voegen aan een parent element. Het voegt een nieuw element toe aan een bestaand element in de DOM. Het wordt gebruikt om elementen aan de pagina toe te voegen.
 
 6. textContent
-Het is een eigenschap van een HTML-element in JavaScript. Met textContent kun je de tekstinhoud van een element instellen. 
+* Het is een eigenschap van een HTML-element in JavaScript. Met textContent kun je de tekstinhoud van een element instellen. 

@@ -72,7 +72,7 @@ listButton.addEventListener('click', function () {
 * Het .trim()-gedeelte zorgt ervoor dat eventuele extra spaties worden verwijderd, wat handig is als de gebruiker per ongeluk spaties heeft toegevoegd. 
 * Dit wordt opgeslagen in de variabele listName.
 
-### Stap 4:
+### Stap 4: Nieuwe list item aanmaken
 ```JavaScript
             // Maak een nieuw lijstitem aan
             const listItem = document.createElement('li');
@@ -87,7 +87,17 @@ listButton.addEventListener('click', function () {
 
 Dit nieuwe lijstitem wordt later toegevoegd aan de list-container die in de aside section zit om het visueel weer te geven.
 
+### Stap 5: De nieuwe list item toevoegen aan de list-container
+```JavaScript
+ listContainer.appendChild(listItem);
+```
 
+* listContainer: Dit is het HTML-element (<ul>) waarin de lijstitems worden weergegeven. Het wordt geselecteerd met document.getElementById('listContainer').
+
+* appendChild(listItem): Hiermee kun je een nieuw gemaakte html element, (listItem) aan het einde van de lijst met children van een ander element (listContainer) toevoegen.
+* listItem: Dit is de nieuwe list item dat eerder is gemaakt met document.createElement('li').
+
+Het voegt dus de nieuw gecreëerde list item toe aan de list container, wat betekent dat het item nu wordt weergegeven als een nieuw element in de lijst op de site. 
 
 
 

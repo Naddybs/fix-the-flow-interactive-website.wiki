@@ -47,51 +47,25 @@ Het is handig om onbedoelde spaties rondom teksten van gebruikersinvoer te verwi
 
 ```JavaScript
  <script>
-       // Stap 1: Selecteer de knop en het formulier met behulp van QuerySelectors
+    
 
         const showFormButton = document.querySelector('.showFormButton');
         const listForm = document.querySelector('.listForm');
         const listButton = document.querySelector('.list-button');
         const listContainer = document.getElementById('listContainer');
 
-        // Stap 2: Voeg een event listener toe aan de knop voor het 'click'-event
-
         showFormButton.addEventListener('click', function(){
-
-        // Stap 3: Voer de functie uit wanneer de knop wordt geklikt
-        // Deze functie schakelt de class 'hidden' van het formulier in en uit
-
             listForm.classList.toggle('hidden');
         });
 
-       // Stap 4: Voeg een event listener toe aan de list-button voor het 'click'-event
-
     listButton.addEventListener('click', function () {
-
-        // Stap 5: Voer de functie uit wanneer de list-button wordt geklikt
-        // Haal de waarde op die in het inputveld is ingevoerd
-
         const listName = document.getElementById('listName').value.trim();
-
-        // Controleer of de waarde niet leeg is voordat je een nieuwe lijst maakt
-
-        if (listName) {
-
-            // Maak een nieuw lijstitem aan
-
+           if (listName) {
             const listItem = document.createElement('li');
             listItem.textContent = listName;
-
-            // Voeg het nieuwe lijstitem toe aan de lijstcontainer
-
-            listContainer.appendChild(listItem);
-
-            // Wis het inputveld
+              listContainer.appendChild(listItem);
 
             document.getElementById('listName').value = '';
-
-            // Verberg het formulier weer door de class hidden toe te voegen
-
             listForm.classList.add('hidden');
         }
     });

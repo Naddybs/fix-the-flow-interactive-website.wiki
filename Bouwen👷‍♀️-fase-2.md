@@ -68,7 +68,9 @@ listButton.addEventListener('click', function () {
 
 * document.getElementById('listName') = Met de `getElementById` kun je HTML elementen selecteren aan de hand van hun ID. In dit geval wordt dus het inputveld geselecteerd met het id 'listName'.
 
-****const listName = Hier wordt de waarde opgehaald die de gebruiker heeft ingevoerd in het inputveld (.value) met het id 'listName'. Het .trim()-gedeelte zorgt ervoor dat eventuele extra spaties worden verwijderd, wat handig is als de gebruiker per ongeluk spaties heeft toegevoegd. Dit wordt opgeslagen in de variabele listName.
+*const listName = Hier wordt de waarde opgehaald die de gebruiker heeft ingevoerd in het inputveld (.value) met het id 'listName'. 
+* Het .trim()-gedeelte zorgt ervoor dat eventuele extra spaties worden verwijderd, wat handig is als de gebruiker per ongeluk spaties heeft toegevoegd. 
+* Dit wordt opgeslagen in de variabele listName.
 
 
 

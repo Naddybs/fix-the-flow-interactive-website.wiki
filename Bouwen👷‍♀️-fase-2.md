@@ -72,5 +72,24 @@ listButton.addEventListener('click', function () {
 * Het .trim()-gedeelte zorgt ervoor dat eventuele extra spaties worden verwijderd, wat handig is als de gebruiker per ongeluk spaties heeft toegevoegd. 
 * Dit wordt opgeslagen in de variabele listName.
 
+### Stap 4:
+```JavaScript
+            // Maak een nieuw lijstitem aan
+            const listItem = document.createElement('li');
+            listItem.textContent = listName;
+```
+
+
+* const listItem: We declareren een constante genaamd listItem om het nieuwe lijstitem op te slaan.
+* document.createElement('li'): Er wordt een nieuw HTML-element aangemaakt voor de lijstitems met document.createElement('li'). Hier maken we een nieuw lijstitem (<li>) aan. 
+
+* listItem.textContent = listName;: De ingevoerde waarde (listName) wordt toegevoegd aan het tekstinhoud van het nieuw aangemaakte lijstitem. Dit zorgt ervoor dat de tekst die de gebruiker heeft ingevoerd, wordt weergegeven in het lijstitem.
+
+Dit nieuwe lijstitem wordt later toegevoegd aan de list-container die in de aside section zit om het visueel weer te geven.
+
+
+
+
+
 
 

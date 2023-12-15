@@ -66,9 +66,9 @@ listButton.addEventListener('click', function () {
 
 ```
 
-* **document.getElementById('listName'): **Met de `getElementById` kun je HTML elementen selecteren aan de hand van hun ID. In dit geval wordt dus het inputveld geselecteerd met het id 'listName'.
+* **document.getElementById('listName'): ** Met de `getElementById` kun je HTML elementen selecteren aan de hand van hun ID. In dit geval wordt dus het inputveld geselecteerd met het id 'listName'.
 
-*  ***const listName: **Hier wordt de waarde opgehaald die de gebruiker heeft ingevoerd in het inputveld (.value) met het id 'listName'. 
+*  ***const listName: ** Hier wordt de waarde opgehaald die de gebruiker heeft ingevoerd in het inputveld (.value) met het id 'listName'. 
 *  **Het .trim()-gedeelte** zorgt ervoor dat eventuele extra spaties worden verwijderd, wat handig is als de gebruiker per ongeluk spaties heeft toegevoegd. 
 * Dit wordt opgeslagen in de variabele listName.
 
@@ -80,10 +80,10 @@ listButton.addEventListener('click', function () {
 ```
 
 
-*  **const listItem:** We declareren een constante genaamd listItem om het nieuwe lijstitem op te slaan.
-*  **document.createElement('li'): **Er wordt een nieuw HTML-element aangemaakt voor de lijstitems met document.createElement('li'). Hier maken we een nieuw lijstitem _<li> _aan. 
+*  **const listItem:**  We declareren een constante genaamd listItem om het nieuwe lijstitem op te slaan.
+*  **document.createElement('li'): ** Er wordt een nieuw HTML-element aangemaakt voor de lijstitems met document.createElement('li'). Hier maken we een nieuw lijstitem _<li> _aan. 
 
-*  **listItem.textContent = listName;:** De ingevoerde waarde (listName) wordt toegevoegd aan het tekstinhoud van het nieuw aangemaakte lijstitem. Dit zorgt ervoor dat de tekst die de gebruiker heeft ingevoerd, wordt weergegeven in het lijstitem.
+*  **listItem.textContent = listName;:**  De ingevoerde waarde (listName) wordt toegevoegd aan het tekstinhoud van het nieuw aangemaakte lijstitem. Dit zorgt ervoor dat de tekst die de gebruiker heeft ingevoerd, wordt weergegeven in het lijstitem.
 
 Dit nieuwe lijstitem wordt later toegevoegd aan de list-container die in de aside section zit om het visueel weer te geven.
 
@@ -93,13 +93,13 @@ Dit nieuwe lijstitem wordt later toegevoegd aan de list-container die in de asid
  document.getElementById('listName').value = '';
 ```
 
-*  **listContainer: **Dit is het HTML-element _<ul>_ waarin de lijstitems worden weergegeven. Het wordt geselecteerd met document.getElementById('listContainer').
+*  **listContainer: ** Dit is het HTML-element _<ul>_ waarin de lijstitems worden weergegeven. Het wordt geselecteerd met document.getElementById('listContainer').
 
 *  **appendChild(listItem):** Hiermee kun je een nieuw gemaakte html element, (listItem) aan het einde van de lijst met children van een ander element (listContainer) toevoegen.
-*  **listItem:** Dit is de nieuwe list item dat eerder is gemaakt met document.createElement('li').
+*  **listItem:**  Dit is de nieuwe list item dat eerder is gemaakt met document.createElement('li').
 
 Het voegt dus de nieuw gecreëerde list item toe aan de list container, wat betekent dat het item nu wordt weergegeven als een nieuw element in de lijst op de site. 
-*  **document.getElementById('listName').value = '';:** Maakt het inputveld weer leeg.
+*  **document.getElementById('listName').value = '';:**  Maakt het inputveld weer leeg.
 
 ### Stap 6: Verander class van het formulier
 ```JavaScript
@@ -108,7 +108,7 @@ listForm.classList.add('hidden');
 
 *  **listForm:** Dit is het HTML-formulier-element dat wordt geselecteerd door document.querySelector('.listForm').
 *  **classList:** Een eigenschap van een element waarmee je toegang hebt tot de lijst met classes die aan het element zijn toegewezen.
-*  **add('hidden'): **Een methode van classList waarmee je een class aan het element kunt toevoegen. Hier wordt dus de class 'hidden' toegevoegd aan het formulier. Het formulier is dan dus niet meer zichtbaar als het niet actief is, door de hidden class kan je elementen verbergen.
+*  **add('hidden'): ** Een methode van classList waarmee je een class aan het element kunt toevoegen. Hier wordt dus de class 'hidden' toegevoegd aan het formulier. Het formulier is dan dus niet meer zichtbaar als het niet actief is, door de hidden class kan je elementen verbergen.
 
 
 

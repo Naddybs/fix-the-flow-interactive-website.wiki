@@ -14,7 +14,7 @@ Je hebt een account bij Funda omdat jij opzoek bent naar een huis.  Je oma is oo
 - duidelijker maken dat een lijst is gecreeerd, scrol functie toevoegen zodat als je een lijst aanmaakt je scrolt naar het overzicht. Of een pop up met lijst aangemaakt, zie hier. verder is micro interactie wel duidelijk. In de form label met lijst naam voor duidelijkheid.
 * Tester 3: Overzicht is goed, functionaliteit duidelijk voor wat ik nu heb.
 * Tester 4: Interactie duidelijk, hetzelfde als de rest. verder gaan om het duidelijker te maken huizen ook erin zetten.
-### Test met gebruikers
+
 
 
 

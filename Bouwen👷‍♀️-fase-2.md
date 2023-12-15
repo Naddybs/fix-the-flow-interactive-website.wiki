@@ -47,8 +47,6 @@ Het is handig om onbedoelde spaties rondom teksten van gebruikersinvoer te verwi
 
 ```JavaScript
  <script>
-    
-
         const showFormButton = document.querySelector('.showFormButton');
         const listForm = document.querySelector('.listForm');
         const listButton = document.querySelector('.list-button');

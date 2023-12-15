@@ -8,6 +8,7 @@ Je hebt een account bij Funda omdat jij opzoek bent naar een huis.  Je oma is oo
 **Volgende scenario** _Je bent pas getrouwd. Jij en je partner zoeken samen naar een huis. Jullie zijn beide druk met werken en willen tijdens werk elkaars overzicht zien van de huizen die jullie bewaren._
 
 ### Proeftest de scenario's
+`Resultaten`
 * Tester 1: Nog niet heel duidelijk dat je huizen bewaarde huizen kan toevoegen in de lijsten. Je ziet niet gelijk dat een lijst word toegevoegd in de aside section je moet eerst scrollen -> fixen
 * Tester 2: Mist het geheel dus het concept is niet heel duidelijk, huizen toevoegen en lijst naam.
 - duidelijker maken dat een lijst is gecreeerd, scrol functie toevoegen zodat als je een lijst aanmaakt je scrolt naar het overzicht. Of een pop up met lijst aangemaakt, zie hier. verder is micro interactie wel duidelijk. In de form label met lijst naam voor duidelijkheid.
@@ -15,5 +16,5 @@ Je hebt een account bij Funda omdat jij opzoek bent naar een huis.  Je oma is oo
 * Tester 4: Interactie duidelijk, hetzelfde als de rest. verder gaan om het duidelijker te maken huizen ook erin zetten.
 ### Test met gebruikers
 
-### resultaten
+
 

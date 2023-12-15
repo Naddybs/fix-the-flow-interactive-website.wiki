@@ -49,7 +49,7 @@ const showFormButton = document.querySelector('.showFormButton');
 const listForm = document.querySelector('.listForm');
 const listButton = document.querySelector('.list-button');
 const listContainer = document.getElementById('listContainer');
-
+```
 * De `document.querySelector` wordt gebruikt om HTML elementen te selecteren op basis van CSS selectors. In mijn code worden dus elementen geselecteerd met de .classes 'showFormButton', 'listForm', 'list-button', en het element met het #id 'listContainer'.
 
 

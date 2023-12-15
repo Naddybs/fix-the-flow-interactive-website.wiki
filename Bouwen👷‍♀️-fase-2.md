@@ -60,5 +60,15 @@ listButton.addEventListener('click', function () {
 * listButton = Het HTML element dat wordt geselecteerd met `document.querySelector`('.list-button').
 * addEventListener('click', function(){ =  Een` eventListener` wordt toegevoegd voor het` 'click'-event` op de listButton. Wanneer de knop dus wordt geklikt, wordt de functie uitgevoerd. 
 
+### Stap 3: 
+```JavaScript
+ const listName = document.getElementById('listName').value.trim();
+
+```
+
+* document.getElementById('listName') = Met de `getElementById` kun je HTML elementen selecteren aan de hand van hun ID. In dit geval wordt dus het inputveld geselecteerd met het id 'listName'.
+
+****const listName = Hier wordt de waarde opgehaald die de gebruiker heeft ingevoerd in het inputveld (.value) met het id 'listName'. Het .trim()-gedeelte zorgt ervoor dat eventuele extra spaties worden verwijderd, wat handig is als de gebruiker per ongeluk spaties heeft toegevoegd. Dit wordt opgeslagen in de variabele listName.
+
 
 

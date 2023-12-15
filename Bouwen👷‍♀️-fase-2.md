@@ -25,12 +25,19 @@ Het is handig om onbedoelde spaties rondom teksten van gebruikersinvoer te verwi
 ## Stap 2: Het aanmaken van lijsten via de form-button?
 
 ### Scherm states resultaten
-**Stap 1: Druk op de 'Maak lijst aan' knop**
+
+**Druk op de 'Maak lijst aan' knop**
 <img width="800" alt="Schermafbeelding 2023-12-15 om 01 30 05" src="https://github.com/Naddybs/fix-the-flow-interactive-website/assets/144009698/860c8b08-d4c1-48e2-822f-cf9f27b705e4">
-**Stap 2: Formulier veschijnt met knop, voer lijstnaam in**
+
+**Formulier veschijnt met knop, voer lijstnaam in**
+
 <img width="800" alt="Schermafbeelding 2023-12-15 om 01 31 37" src="https://github.com/Naddybs/fix-the-flow-interactive-website/assets/144009698/4e91f424-4b10-47f8-94b6-d53098c83d7d">
-**Stap 3: Submit tekst invoer door op de knop te drukken**
+
+**Submit tekst invoer door op de knop te drukken**
+
 <img width="800" alt="Schermafbeelding 2023-12-15 om 01 32 45" src="https://github.com/Naddybs/fix-the-flow-interactive-website/assets/144009698/ae20a9a6-b6a4-4c0d-9087-63e30c782ce6">\
-**Stap 4: Lijst wordt aangemaakt in aside section**
+
+**Lijst wordt aangemaakt in aside section**
+
 <img width="800" alt="Schermafbeelding 2023-12-15 om 01 33 16" src="https://github.com/Naddybs/fix-the-flow-interactive-website/assets/144009698/fea5a504-841e-4fe9-a735-8f0e0cd474f3">
 

@@ -75,13 +75,6 @@ Zero State en Banner:
 <img width="800" alt="Schermafbeelding 2023-12-21 om 23 46 52" src="https://github.com/Naddybs/fix-the-flow-interactive-website/assets/144009698/c93ea3fe-7a33-41ae-8bff-0ea7b38e35a9">
 
 
-
-
-
-
-
-
-
 ## Progressive disclosure
 `Progressive disclosure` betekent stap voor stap informatie onthullen in plaats van alles in één keer te laten zien. Het idee is om gebruikers niet te overweldigen, maar in plaats daarvan alleen de nodige informatie te tonen op het moment dat het relevant is. Het maakt de gebruikerservaring vriendelijker door te voorkomen dat mensen te veel informatie tegelijk moeten verwerken.
 
@@ -125,5 +118,23 @@ Gebruikers voelen zich hierdoor zelfverzekerd en comfortabel tijdens hun interac
 Op deze manier wordt de gebruiker niet alleen effectief geleid, maar behoudt ook de controle over hun interactie met de website, wat resulteert in een positieve en zelfverzekerde gebruikerservaring.
 
 
+## Feedback en Feedforward
 
+1. **Feedback:**
+   * Feedback vertelt ons wat we goed doen en waar we kunnen groeien.*
+
+2. **Feedforward:**
+   * Feedforward zijn suggesties en ideeën over hoe we onze interactie kunnen verbeteren en leren.*
+
+**Toepassing in de Interactieve Website:**
+
+1. **Feedback:**
+   - *Ik verzamelde feedback tijdens een user test en een zero-state test, waarbij medestudenten de website gebruikte. Deze feedback vertelde me wat duidelijk was en wat verbeterd kon worden.
+_Resultaten:_
+
+
+2. **Feedforward:**
+   - *Met deze feedback in gedachten heb ik aanpassingen gemaakt, zoals het toevoegen van huizen aan de mockup en het verbeteren van de banner. Dit is mijn feedforward - het implementeren van verbeteringen gebaseerd op wat ik heb geleerd.*
+
+*Op deze manier zorgen feedback en feedforward ervoor dat de interactieve website zich blijft ontwikkelen, waardoor het een vriendelijke en gebruiksvriendelijke plek wordt voor de bezoekers.*
 

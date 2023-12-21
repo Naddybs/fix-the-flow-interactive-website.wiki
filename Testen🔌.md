@@ -146,3 +146,9 @@ _Resultaten:_
 
 Op deze manier zorgen feedback en feedforward ervoor dat de interactieve website zich blijft ontwikkelen, waardoor het gebruiksvriendelijke wordt voor de bezoekers.
 
+## Toegankelijkheid
+<img width="1434" alt="Schermafbeelding 2023-12-08 om 10 32 02" src="https://github.com/Naddybs/fix-the-flow-interactive-website/assets/144009698/57dae0c0-1eb5-4395-8898-82f22310c0d3">
+
+<img width="1168" alt="Schermafbeelding 2023-12-07 om 19 10 01" src="https://github.com/Naddybs/fix-the-flow-interactive-website/assets/144009698/9365d97b-b211-4684-a12a-1255c81efbac">
+<img width="1173" alt="Schermafbeelding 2023-12-07 om 19 10 47" src="https://github.com/Naddybs/fix-the-flow-interactive-website/assets/144009698/55af9278-f847-4c2d-bd4d-eb102bfc572b">
+<img width="650" alt="Schermafbeelding 2023-12-07 om 19 07 51" src="https://github.com/Naddybs/fix-the-flow-interactive-website/assets/144009698/b508f499-c66f-4d0a-ab87-47ad76b15cf8">

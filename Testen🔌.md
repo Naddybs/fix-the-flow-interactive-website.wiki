@@ -43,6 +43,23 @@ Ik heb de volgende feedback ontvangen.
 
 <img width="933" alt="Schermafbeelding 2023-12-21 om 23 08 14" src="https://github.com/Naddybs/fix-the-flow-interactive-website/assets/144009698/2016c6b5-e157-4255-8f94-345865bcf0ab">
 
+## Progressive disclosure
+`Progressive disclosure` betekent stap voor stap informatie onthullen in plaats van alles in één keer te laten zien. Het idee is om gebruikers niet te overweldigen, maar in plaats daarvan alleen de nodige informatie te tonen op het moment dat het relevant is. Het maakt de gebruikerservaring vriendelijker door te voorkomen dat mensen te veel informatie tegelijk moeten verwerken.
+
+<img width="748" alt="Schermafbeelding 2023-12-21 om 23 16 04" src="https://github.com/Naddybs/fix-the-flow-interactive-website/assets/144009698/726ea970-a3e7-4f0c-9699-da0e2c89d1d0">
+
+In mijn interactieve website voor het aanmaken van lijsten heb ik gebruikgemaakt van verschillende vormen van progressive disclosure om de gebruikerservaring te verbeteren:
+
+**Stapsgewijze Onthulling van Functionaliteiten:**
+
+De startpagina van _'Mijn lijsten'_ toont in eerste instantie slechts een minimale weergave met de knop _"Maak lijst aan +"_. Pas wanneer gebruikers hierop klikken, wordt de funcionaliteit onthult, waardoor ze een bewuste keuze maken om meer informatie te verkennen.
+<img width="1440" alt="Schermafbeelding 2023-12-15 om 01 30 05" src="https://github.com/Naddybs/fix-the-flow-interactive-website/assets/144009698/ab8b5e07-97f9-4741-9b8b-08136d489476">
+
+Zero State naar Interactieve State:
+
+De overgang van de zero state op de homepage naar de interactieve state, waarin gebruikers daadwerkelijk een lijst kunnen aanmaken, gebeurt geleidelijk en stapsgewijs. De zero state bevat beperkte informatie met de knop "Maak lijst aan +", en pas bij interactie wort de volledige functionaliteit zichtbaar.
+
+<img width="1440" alt="Schermafbeelding 2023-12-15 om 01 31 37" src="https://github.com/Naddybs/fix-the-flow-interactive-website/assets/144009698/db6c774a-e3f9-4353-bd8d-6833180fa08b">
 
 
 

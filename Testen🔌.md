@@ -38,7 +38,9 @@ _Kun je raden wat de knop "Maak lijst aan +" doet?_
 
 Deze vraag was gericht op het beoordelen van de duidelijkheid van de micro-interactie. Het doel was om te begrijpen of de functionaliteit intuïtief was voor een nieuwe gebruiker.
 
+Ik heb de volgende feedback ontvangen.
 
+https://github.com/Naddybs/fix-the-flow-interactive-website/issues/5#issue-2050212319
 
 
 

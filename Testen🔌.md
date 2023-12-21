@@ -44,6 +44,44 @@ Ik heb de volgende feedback ontvangen.
 
 <img width="933" alt="Schermafbeelding 2023-12-21 om 23 08 14" src="https://github.com/Naddybs/fix-the-flow-interactive-website/assets/144009698/2016c6b5-e157-4255-8f94-345865bcf0ab">
 
+### Navigeren en labels
+
+Navigatie en labels zijn belangrijk tijdens het bouwen van je website. Ze zijn essentieel om gebruikers op een makkelijke manier door de website te leiden en hen te helpen begrijpen waar ze zich bevinden. Duidelijke navigatie en labels maken de website gebruiksvriendelijk. Gebruikers kunnen moeiteloos door de verschillende pagina's en functies navigeren, zonder te hoeven raden waar ze naartoe moeten.
+
+* Een duidelijke en intuïtieve navigatie maakt het voor gebruikers gemakkelijk om te vinden wat ze zoeken, waardoor ze niet verdwalen.
+* Labels fungeren als wegwijzers die gebruikers vertellen wat elk element betekent. Duidelijke labels maken de functionaliteiten begrijpelijk en toegankelijk. Ze verminderen de kans op verwarring.
+
+In mijn interactieve website heb ik deze principes toegepast door te denken over de plaatsing van knoppen, het gebruik van duidelijke labels, waardoor gebruikers met gemak door de site kunnen navigeren. Hieronder beschrijf ik hoe ik deze elementen heb toegepast.
+
+
+Navigatiebalk:
+
+* In de bovenste navigatiebalk (Nav Bar) heb ik een duidelijke link toegevoegd met het label "Mijn Lijsten". Deze link fungeert als een directe route naar de specifieke pagina waar gebruikers hun lijsten kunnen aanmaken en beheren.
+
+Zero State en Banner:
+
+* In de zero state van de mijn lijsten pagina wordt de knop "Maak hier lijst aan +" weergegeven als een uitnodigende label. Wanneer gebruikers deze knop activeren, opent een invoerveld waar ze een lijstnaam kunnen invoeren, waardoor ze stap voor stap door het proces worden geleid.
+<img width="800" alt="Schermafbeelding 2023-12-15 om 01 30 05" src="https://github.com/Naddybs/fix-the-flow-interactive-website/assets/144009698/d783ce84-7224-4296-a2e3-8714045a77e5">
+26cd4">
+
+<img width="800" alt="Schermafbeelding 2023-12-15 om 01 31 37" src="https://github.com/Naddybs/fix-the-flow-interactive-website/assets/144009698/ec950585-faac-472a-bba2-41da129
+
+
+* In de banner wordt de pagina waarop de gebruiker zich bevindt opvallend weergegeven. Grote iconen met duidelijke labels zoals "Mijn Lijsten" en "Bewaarde Huizen" dienen als visuele indicatoren van de huidige locatie.
+<img width="800" alt="Schermafbeelding 2023-12-21 om 23 44 48" src="https://github.com/Naddybs/fix-the-flow-interactive-website/assets/144009698/74d23635-2ee5-41bb-ba6e-701d13396907">
+
+* De gebruiker kan via de algemene bewaarde huizen pagina ook navigeren naar de lijsten pagina door op deze knop te drukken, als ze dat sneller willen doen kan dat dus gewoon via de navigatiebalk.
+
+<img width="800" alt="Schermafbeelding 2023-12-21 om 23 46 52" src="https://github.com/Naddybs/fix-the-flow-interactive-website/assets/144009698/c93ea3fe-7a33-41ae-8bff-0ea7b38e35a9">
+
+
+
+
+
+
+
+
+
 ## Progressive disclosure
 `Progressive disclosure` betekent stap voor stap informatie onthullen in plaats van alles in één keer te laten zien. Het idee is om gebruikers niet te overweldigen, maar in plaats daarvan alleen de nodige informatie te tonen op het moment dat het relevant is. Het maakt de gebruikerservaring vriendelijker door te voorkomen dat mensen te veel informatie tegelijk moeten verwerken.
 

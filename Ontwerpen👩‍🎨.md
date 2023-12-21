@@ -15,4 +15,16 @@ Voor het ontwerp heb ik een wireflow gemaakt om de micro-interactie visueel te b
 
 De wireflow geeft een duidelijk overzicht van de overgang tussen deze twee states, waardoor een gestroomlijnde gebruikerservaring ontstaat. Het ontwerp zorgt ervoor dat de gebruiker geleidelijk wordt geleid naar het aanmaken van een nieuwe lijst op een simpele manier.
 
+<img width="458" alt="Schermafbeelding 2023-12-01 om 04 19 57" src="https://github.com/Naddybs/fix-the-flow-interactive-website/assets/144009698/ed99c296-a4f5-4b9d-a291-a9d5ffab7a8a">
+<img width="429" alt="Schermafbeelding 2023-12-01 om 04 20 22" src="https://github.com/Naddybs/fix-the-flow-interactive-website/assets/144009698/6c2491ef-f689-43eb-b46b-b85f6584c6de">
+
+<img width="923" alt="Schermafbeelding 2023-12-06 om 11 54 40" src="https://github.com/Naddybs/fix-the-flow-interactive-website/assets/144009698/97a49fbe-cd09-435f-b172-97bc50f2b8fc">
+
+
+### Toegankelijkheid kleurgebruik
+
+<img width="800" alt="Schermafbeelding 2023-12-07 om 19 10 01" src="https://github.com/Naddybs/fix-the-flow-interactive-website/assets/144009698/9365d97b-b211-4684-a12a-1255c81efbac">
+<img width="800" alt="Schermafbeelding 2023-12-07 om 19 10 47" src="https://github.com/Naddybs/fix-the-flow-interactive-website/assets/144009698/55af9278-f847-4c2d-bd4d-eb102bfc572b">
+<img width="800" alt="Schermafbeelding 2023-12-07 om 19 07 51" src="https://github.com/Naddybs/fix-the-flow-interactive-website/assets/144009698/b508f499-c66f-4d0a-ab87-47ad76b15cf8">
+
 

@@ -22,6 +22,7 @@ De zero state verwijst naar de initiële staat waarin de gebruiker zich bevindt 
 De zero state van mijn website kan visueel worden weergegeven als de startpagina van 'Mijn lijsten' waarin nog geen aangemaakte lijsten zichtbaar zijn. Er is een lege staat met een uitnodiging die de gebruiker aanmoedigt om hun eerste lijst aan te maken door op de daarvoor bestemde knop te klikken.
 
 Dit aspect van de zero state is van belang omdat het de gebruiker een duidelijk startpunt biedt en hen aanmoedigt om de actie te ondernemen, in dit geval dus het aanmaken van hun eerste lijst. 
+
 <img width="1423" alt="Schermafbeelding 2023-12-21 om 22 59 59" src="https://github.com/Naddybs/fix-the-flow-interactive-website/assets/144009698/68f61437-cab6-435d-b3c8-e5a39c5d3161">
 
 
@@ -53,6 +54,7 @@ In mijn interactieve website voor het aanmaken van lijsten heb ik gebruikgemaakt
 **Stapsgewijze Onthulling van Functionaliteiten:**
 
 De startpagina van _'Mijn lijsten'_ toont in eerste instantie slechts een minimale weergave met de knop _"Maak lijst aan +"_. Pas wanneer gebruikers hierop klikken, wordt de funcionaliteit onthult, waardoor ze een bewuste keuze maken om meer informatie te verkennen.
+
 <img width="1440" alt="Schermafbeelding 2023-12-15 om 01 30 05" src="https://github.com/Naddybs/fix-the-flow-interactive-website/assets/144009698/ab8b5e07-97f9-4741-9b8b-08136d489476">
 
 Zero State naar Interactieve State:
@@ -60,6 +62,7 @@ Zero State naar Interactieve State:
 De overgang van de zero state op de homepage naar de interactieve state, waarin gebruikers daadwerkelijk een lijst kunnen aanmaken, gebeurt geleidelijk en stapsgewijs. De zero state bevat beperkte informatie met de knop "Maak lijst aan +", en pas bij interactie wort de volledige functionaliteit zichtbaar.
 
 <img width="1440" alt="Schermafbeelding 2023-12-15 om 01 31 37" src="https://github.com/Naddybs/fix-the-flow-interactive-website/assets/144009698/db6c774a-e3f9-4353-bd8d-6833180fa08b">
+
 
 
 

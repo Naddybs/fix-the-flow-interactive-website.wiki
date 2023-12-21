@@ -1,3 +1,4 @@
+## User tests
 ### Maak een lijst met taken die je wil testen
 De gebruiker moet lijsten aan kunnen maken om bewaarde huizen in te categoriseren. 
 
@@ -15,7 +16,19 @@ Je hebt een account bij Funda omdat jij opzoek bent naar een huis.  Je oma is oo
 * Tester 3: Overzicht is goed, functionaliteit duidelijk voor wat ik nu heb.
 * Tester 4: Interactie duidelijk, hetzelfde als de rest. verder gaan om het duidelijker te maken huizen ook erin zetten.
 
-## Sprint revieuw Funda
+## Zero state
+De zero state verwijst naar de initiële staat waarin de gebruiker zich bevindt bij het eerste bezoek of wanneer er nog geen acties zijn ondernomen. In het geval van het aanmaken van lijsten op de funda website zou de zero state zich voordoen wanneer de gebruiker nog geen lijsten heeft aangemaakt.
+
+De zero state van mijn website kan visueel worden weergegeven als de startpagina van 'Mijn lijsten' waarin nog geen aangemaakte lijsten zichtbaar zijn. Er is een lege staat met een uitnodiging die de gebruiker aanmoedigt om hun eerste lijst aan te maken door op de daarvoor bestemde knop te klikken.
+
+Dit aspect van de zero state is van belang omdat het de gebruiker een duidelijk startpunt biedt en hen aanmoedigt om de actie te ondernemen, in dit geval dus het aanmaken van hun eerste lijst. 
+
+<img width="1440" alt="Schermafbeelding 2023-12-08 om 02 30 43" src="https://github.com/Naddybs/fix-the-flow-interactive-website/assets/144009698/8e67a7fe-ebd8-459c-be49-f281bbafc0d5">
+
+### Zero state testen
+
+
+
 
 
 

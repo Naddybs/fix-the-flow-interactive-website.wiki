@@ -131,10 +131,18 @@ Op deze manier wordt de gebruiker niet alleen effectief geleid, maar behoudt ook
 1. **Feedback:**
    - *Ik verzamelde feedback tijdens een user test en een zero-state test, waarbij medestudenten de website gebruikte. Deze feedback vertelde me wat duidelijk was en wat verbeterd kon worden.
 _Resultaten:_
+* Tester 1: Nog niet heel duidelijk dat je huizen bewaarde huizen kan toevoegen in de lijsten. Je ziet niet gelijk dat een lijst word toegevoegd in de aside section je moet eerst scrollen -> fixen
+* Tester 2: Mist het geheel dus het concept is niet heel duidelijk, huizen toevoegen en lijst naam.
+- duidelijker maken dat een lijst is gecreeerd, scrol functie toevoegen zodat als je een lijst aanmaakt je scrolt naar het overzicht. Of een pop up met lijst aangemaakt, zie hier. verder is micro interactie wel duidelijk. In de form label met lijst naam voor duidelijkheid.
+* Tester 3: Overzicht is goed, functionaliteit duidelijk voor wat ik nu heb.
+* Tester 4: Interactie duidelijk, hetzelfde als de rest. verder gaan om het duidelijker te maken huizen ook erin zetten.
+
+<img width="933" alt="Schermafbeelding 2023-12-21 om 23 08 14" src="https://github.com/Naddybs/fix-the-flow-interactive-website/assets/144009698/a4a3dc69-1d92-4af5-bf2b-5f18b188919a">
+
 
 
 2. **Feedforward:**
-   - *Met deze feedback in gedachten heb ik aanpassingen gemaakt, zoals het toevoegen van huizen aan de mockup en het verbeteren van de banner. Dit is mijn feedforward - het implementeren van verbeteringen gebaseerd op wat ik heb geleerd.*
+   * Met deze feedback in gedachten wil ik aanpassingen maken, zoals het toevoegen van huizen aan de mockup en het verbeteren van de banner. Dit is mijn feedforward, het implementeren van verbeteringen gebaseerd op wat ik heb geleerd.
 
-*Op deze manier zorgen feedback en feedforward ervoor dat de interactieve website zich blijft ontwikkelen, waardoor het een vriendelijke en gebruiksvriendelijke plek wordt voor de bezoekers.*
+Op deze manier zorgen feedback en feedforward ervoor dat de interactieve website zich blijft ontwikkelen, waardoor het gebruiksvriendelijke wordt voor de bezoekers.
 

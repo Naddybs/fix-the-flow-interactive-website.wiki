@@ -23,7 +23,7 @@ De zero state van mijn website kan visueel worden weergegeven als de startpagina
 
 Dit aspect van de zero state is van belang omdat het de gebruiker een duidelijk startpunt biedt en hen aanmoedigt om de actie te ondernemen, in dit geval dus het aanmaken van hun eerste lijst. 
 
-<img width="1423" alt="Schermafbeelding 2023-12-21 om 22 59 59" src="https://github.com/Naddybs/fix-the-flow-interactive-website/assets/144009698/68f61437-cab6-435d-b3c8-e5a39c5d3161">
+<img width="800" alt="Schermafbeelding 2023-12-21 om 22 59 59" src="https://github.com/Naddybs/fix-the-flow-interactive-website/assets/144009698/68f61437-cab6-435d-b3c8-e5a39c5d3161">
 
 
 ### Zero state testen
@@ -54,20 +54,20 @@ Navigatie en labels zijn belangrijk tijdens het bouwen van je website. Ze zijn e
 In mijn interactieve website heb ik deze principes toegepast door te denken over de plaatsing van knoppen, het gebruik van duidelijke labels, waardoor gebruikers met gemak door de site kunnen navigeren. Hieronder beschrijf ik hoe ik deze elementen heb toegepast.
 
 
-Navigatiebalk:
+`Navigatiebalk:`
 
-* In de bovenste navigatiebalk (Nav Bar) heb ik een duidelijke link toegevoegd met het label "Mijn Lijsten". Deze link fungeert als een directe route naar de specifieke pagina waar gebruikers hun lijsten kunnen aanmaken en beheren.
-
+* In de navigatiebalk heb ik een duidelijke link toegevoegd met het label "Mijn Lijsten". Deze link fungeert als een directe route naar de specifieke pagina waar gebruikers hun lijsten kunnen aanmaken en beheren.
 Zero State en Banner:
 
 * In de zero state van de mijn lijsten pagina wordt de knop "Maak hier lijst aan +" weergegeven als een uitnodigende label. Wanneer gebruikers deze knop activeren, opent een invoerveld waar ze een lijstnaam kunnen invoeren, waardoor ze stap voor stap door het proces worden geleid.
-<img width="800" alt="Schermafbeelding 2023-12-15 om 01 30 05" src="https://github.com/Naddybs/fix-the-flow-interactive-website/assets/144009698/d783ce84-7224-4296-a2e3-8714045a77e5">
-26cd4">
+
+<img width="800" alt="Schermafbeelding 2023-12-15 om 01 30 05" src="https://github.com/Naddybs/fix-the-flow-interactive-website/assets/144009698/81e1e410-f68f-4cbd-9fa4-ace3a8ff00da">
 
 <img width="800" alt="Schermafbeelding 2023-12-15 om 01 31 37" src="https://github.com/Naddybs/fix-the-flow-interactive-website/assets/144009698/ec950585-faac-472a-bba2-41da129
 
 
 * In de banner wordt de pagina waarop de gebruiker zich bevindt opvallend weergegeven. Grote iconen met duidelijke labels zoals "Mijn Lijsten" en "Bewaarde Huizen" dienen als visuele indicatoren van de huidige locatie.
+
 <img width="800" alt="Schermafbeelding 2023-12-21 om 23 44 48" src="https://github.com/Naddybs/fix-the-flow-interactive-website/assets/144009698/74d23635-2ee5-41bb-ba6e-701d13396907">
 
 * De gebruiker kan via de algemene bewaarde huizen pagina ook navigeren naar de lijsten pagina door op deze knop te drukken, als ze dat sneller willen doen kan dat dus gewoon via de navigatiebalk.

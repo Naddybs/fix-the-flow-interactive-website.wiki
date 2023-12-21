@@ -40,7 +40,8 @@ Deze vraag was gericht op het beoordelen van de duidelijkheid van de micro-inter
 
 Ik heb de volgende feedback ontvangen.
 
-https://github.com/Naddybs/fix-the-flow-interactive-website/issues/5#issue-2050212319
+
+<img width="933" alt="Schermafbeelding 2023-12-21 om 23 08 14" src="https://github.com/Naddybs/fix-the-flow-interactive-website/assets/144009698/2016c6b5-e157-4255-8f94-345865bcf0ab">
 
 
 

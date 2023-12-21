@@ -101,7 +101,28 @@ De overgang van de zero state op de homepage naar de interactieve state, waarin 
 
 <img width="1440" alt="Schermafbeelding 2023-12-15 om 01 31 37" src="https://github.com/Naddybs/fix-the-flow-interactive-website/assets/144009698/db6c774a-e3f9-4353-bd8d-6833180fa08b">
 
+### **Gebruikers in Controle Houden**
 
+`Als je gebruikers in controle houdt, betekent dit dat je hen laat bepalen wat er gebeurt en hoe ze met de website omgaan. Dit heeft positieve gevolgen voor hun ervaring.`
+
+Gebruikers voelen zich hierdoor zelfverzekerd en comfortabel tijdens hun interactie met de website. Ze hebben het gevoel dat ze de baas zijn en kunnen gemakkelijk bepalen waar ze naartoe willen. Zo ervaren ze minder verwarring en frustratie en begrijpen ze de website makkelijker zonder een overweldigend gevoel. Dit kan bereikt worden door gebruikers visuele aanwijzingen en duidelijke labels te geven. Zo weten ze precies waar ze zich bevinden en welke acties ze kunnen ondernemen.
+
+
+**Toepassing in de Interactieve Website:**
+
+1. **Duidelijke Navigatie:**
+   * Ik heb gezorgd voor een eenvoudige navigatie met duidelijke labels, zoals "Mijn Lijsten" en "Bewaarde Huizen". Hierdoor kunnen gebruikers snel naar de gewenste pagina's gaan en behouden ze de controle.
+
+2. **Grote Banner met Labels:**
+   * In de banner gebruik ik grote iconen en duidelijke labels om aan te geven op welke pagina de gebruiker zich bevindt. Dit geeft hen het gevoel van controle en maakt de huidige locatie helder.
+
+3. **Progressive Disclosure:**
+   * Door stap voor stap informatie te onthullen, zoals de knop "Maak hier lijst aan +", geef ik gebruikers de controle over het proces. Ze beslissen wanneer ze verder willen gaan en nieuwe informatie willen zien.*
+
+4. **Begrijpelijke Labels in Invoervelden:**
+   * Ik wil duidelijke labels gebruiken zoals "Lijstnaam" in het invoerveld, waardoor gebruikers begrijpen wat er van hen wordt verwacht. Dit vergroot hun gevoel van controle over het maken van lijsten. (dit moet ik nog toepassen)
+
+Op deze manier wordt de gebruiker niet alleen effectief geleid, maar behoudt ook de controle over hun interactie met de website, wat resulteert in een positieve en zelfverzekerde gebruikerservaring.
 
 
 

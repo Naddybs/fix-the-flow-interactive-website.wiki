@@ -22,10 +22,23 @@ De zero state verwijst naar de initiële staat waarin de gebruiker zich bevindt 
 De zero state van mijn website kan visueel worden weergegeven als de startpagina van 'Mijn lijsten' waarin nog geen aangemaakte lijsten zichtbaar zijn. Er is een lege staat met een uitnodiging die de gebruiker aanmoedigt om hun eerste lijst aan te maken door op de daarvoor bestemde knop te klikken.
 
 Dit aspect van de zero state is van belang omdat het de gebruiker een duidelijk startpunt biedt en hen aanmoedigt om de actie te ondernemen, in dit geval dus het aanmaken van hun eerste lijst. 
+<img width="1423" alt="Schermafbeelding 2023-12-21 om 22 59 59" src="https://github.com/Naddybs/fix-the-flow-interactive-website/assets/144009698/68f61437-cab6-435d-b3c8-e5a39c5d3161">
 
-<img width="1440" alt="Schermafbeelding 2023-12-08 om 02 30 43" src="https://github.com/Naddybs/fix-the-flow-interactive-website/assets/144009698/8e67a7fe-ebd8-459c-be49-f281bbafc0d5">
 
 ### Zero state testen
+In de testfase van mijn interactieve website heb ik een zero state test uitgevoerd met een medestudent die geen voorkennis had over mijn opdrachtgever of de specifieke kenmerken van mijn website. Het doel van deze test was om realistischere feedback te verzamelen, waarbij de gebruiker geen voorkennis had en de interface intuïtief moest begrijpen.
+
+Tijdens de test heb ik haar gevraagd om de volgende vragen te beantwoorden:
+
+_Wat is je eerste indruk van de homepage?_
+
+Hiermee wilde ik de initiële reactie peilen en beoordelen of de zero state een duidelijk startpunt bood.
+
+_Kun je raden wat de knop "Maak lijst aan +" doet?_
+
+Deze vraag was gericht op het beoordelen van de duidelijkheid van de micro-interactie. Het doel was om te begrijpen of de functionaliteit intuïtief was voor een nieuwe gebruiker.
+
+
 
 
 

@@ -15,6 +15,7 @@ Je hebt een account bij Funda omdat jij opzoek bent naar een huis.  Je oma is oo
 * Tester 3: Overzicht is goed, functionaliteit duidelijk voor wat ik nu heb.
 * Tester 4: Interactie duidelijk, hetzelfde als de rest. verder gaan om het duidelijker te maken huizen ook erin zetten.
 
+## Sprint revieuw Funda
 
 
 

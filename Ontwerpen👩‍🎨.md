@@ -1,4 +1,8 @@
-# Ontwerpfase wireflows
+# Ontwerpbenadering
+
+Deze sprint wil ik ervoor zorgen dat gebruikers gemakkelijk lijsten kunnen maken voor het organiseren van bewaarde huizen. Mijn aanpak draaide om duidelijkheid en gebruiksvriendelijkheid, terwijl ik de stijl van Funda integreerde. Ik focuste op de behoefte van gebruikers om eenvoudig lijsten aan te maken. Mijn ontwerp moet intuïtief zijn, zodat gebruikers zonder moeite door de website kunnen navigeren. Tijdens het ontwerpen  heb ik de eerder gemaakte living styleguide weer als opzet gebruikt. Ik wil de funda huisstijl duidelijk inmplementeren, met de herkenbare en kenmerkende kleuren van funda.
+
+##  Ontwerpfase wireflows
 
 Voor het ontwerp heb ik een wireflow gemaakt om de micro-interactie visueel te begrijpen en de verschillende states van deze interactie weer te geven.
 

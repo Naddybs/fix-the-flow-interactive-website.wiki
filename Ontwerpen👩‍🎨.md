@@ -15,6 +15,13 @@ Voor het ontwerp heb ik een wireflow gemaakt om de micro-interactie visueel te b
 
 De wireflow geeft een duidelijk overzicht van de overgang tussen deze twee states, waardoor een gestroomlijnde gebruikerservaring ontstaat. Het ontwerp zorgt ervoor dat de gebruiker geleidelijk wordt geleid naar het aanmaken van een nieuwe lijst op een simpele manier.
 
+`State 3`
+* Na indrukken verschijnt formulier met knop.
+* Gebruiker voert lijstnaam in en drukt op de knop.
+* De lijst wordt aangemaakt en verschijnt in de aside-sectie.
+
+
+
 ### Ontwerp wireframes
 
 In de ontwerpfase heb ik de vraag van de opdrachtgever geanalyseerd, waarbij ik de behoeften en doelstellingen van Funda heb begrepen. Dit omvatte specifieke gebruikersvereisten, zoals het creëren en delen van lijsten, om aan hun verwachtingen te voldoen.
